@@ -1,0 +1,18 @@
+{
+  "$schema": "../schemas/license.schema.json",
+  "spdx_id": "LicenseRef-MITNC-1.0",
+  "name": "MIT + NO CLAUDE License (MITNC-1.0)",
+  "family": "party-exclusion/custom",
+  "commercial_product_integration": "Allowed for non-excluded parties, but the exclusion restricts tools and recipients; block until legal review",
+  "main_consideration": "Grants no rights to Anthropic, its affiliates, people acting for them or their automated systems (Claude and Claude Code are named); licensees must not knowingly provide the work or derivatives to them",
+  "notice_attribution": "Copyright + permission notice + Section 2 exclusion; the exclusion flows down to redistributions and derivatives",
+  "source_code_distribution_trigger": "No source disclosure duty; notice and exclusion duties apply to copies and derivatives",
+  "saas_network_consideration": "No network source duty; check whether any tool, vendor or customer in the delivery chain is an excluded party",
+  "default_screening_risk": "red",
+  "reference_url": "https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE",
+  "additional_sources": [
+    "https://mitnoclaude.org/"
+  ],
+  "legal_review_required": true,
+  "notes": "Not on the SPDX License List (checked against 3.29.0); not MIT and not a noncommercial license. License text read at commit c60939f on 2026-12-22. Entry drafted with Claude Code, a tool the license names as excluded; legal should confirm the rating independently. Screening guidance only; not legal advice."
+}

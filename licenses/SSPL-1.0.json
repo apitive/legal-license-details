@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/license.schema.json",
   "spdx_id": "SSPL-1.0",
-  "name": "Server Side Public License v1",
+  "name": "Server Side Public License, v 1",
   "family": "source-available, service copyleft",
   "commercial_product_integration": "Conditional/high risk for competing managed services",
   "main_consideration": "Service offering can trigger broad service source disclosure; not OSI-approved",

@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/license.schema.json",
   "spdx_id": "CC-BY-NC-ND-4.0",
-  "name": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International",
+  "name": "Creative Commons Attribution Non Commercial No Derivatives 4.0 International",
   "family": "noncommercial content",
   "commercial_product_integration": "Generally incompatible with commercial uses without permission",
   "main_consideration": "NonCommercial + NoDerivatives restrictions",

@@ -85,6 +85,11 @@ pairs:
     result: conflict
     note: Source-available terms are not open source licenses; the restrictions travel with the code.
 
+  - inbound: [LicenseRef-MITNC-1.0]
+    outbound: [GPL-2.0-only, GPL-2.0-or-later, GPL-3.0-only, GPL-3.0-or-later, AGPL-3.0-only, AGPL-3.0-or-later, any_open_source]
+    result: conflict
+    note: The party exclusion travels with the code and is a further restriction that open source terms do not allow.
+
   - inbound: [NOASSERTION]
     outbound: [any]
     result: conflict

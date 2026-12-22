@@ -47,7 +47,7 @@ triggers:
     severity: medium
     action: Publish changes to covered files.
   - id: custom-terms
-    when: "license in [BUSL-1.1, LicenseRef-Proprietary, Commons-Clause]"
+    when: "license in [BUSL-1.1, LicenseRef-Proprietary, Commons-Clause, LicenseRef-MITNC-1.0]"
     severity: medium
     action: Project-specific terms; read the actual text.
   - id: version-ambiguity

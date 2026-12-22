@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/license.schema.json",
   "spdx_id": "BSD-2-Clause",
-  "name": "BSD 2-Clause Simplified License",
+  "name": "BSD 2-Clause \"Simplified\" License",
   "family": "permissive",
   "commercial_product_integration": "Generally allowed",
   "main_consideration": "Keep copyright, conditions and disclaimer",
