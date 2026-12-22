@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/license.schema.json",
   "spdx_id": "CC-BY-SA-4.0",
-  "name": "Creative Commons Attribution-ShareAlike 4.0 International",
+  "name": "Creative Commons Attribution Share Alike 4.0 International",
   "family": "content copyleft",
   "commercial_product_integration": "Conditional for assets",
   "main_consideration": "Adapted materials share-alike; possible incompatibility with software licenses",

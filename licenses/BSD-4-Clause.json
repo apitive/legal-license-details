@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/license.schema.json",
   "spdx_id": "BSD-4-Clause",
-  "name": "BSD 4-Clause Original License",
+  "name": "BSD 4-Clause \"Original\" or \"Old\" License",
   "family": "permissive with advertising clause",
   "commercial_product_integration": "Conditional",
   "main_consideration": "Advertising acknowledgement obligation; compatibility concerns",

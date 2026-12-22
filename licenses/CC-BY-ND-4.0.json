@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/license.schema.json",
   "spdx_id": "CC-BY-ND-4.0",
-  "name": "Creative Commons Attribution-NoDerivatives 4.0 International",
+  "name": "Creative Commons Attribution No Derivatives 4.0 International",
   "family": "no-derivatives content",
   "commercial_product_integration": "Conditional for assets",
   "main_consideration": "Cannot share adapted material under license; commercial unmodified sharing can be permitted",

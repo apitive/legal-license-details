@@ -4,7 +4,7 @@ Curated license knowledge base for screening whether open-source code can be inc
 
 **Preliminary screening only. This is not legal advice.** Scope is a curated set of common software, content and source-available licenses, not the full SPDX list.
 
-Version 1.0, reviewed 2026-11-23.
+Version 1.1, reviewed 2026-11-23. SPDX identifiers and names follow [SPDX License List](https://spdx.org/licenses/) 3.29.0 (released 2026-09-16).
 
 ## Layout
 

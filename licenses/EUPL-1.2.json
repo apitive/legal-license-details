@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/license.schema.json",
   "spdx_id": "EUPL-1.2",
-  "name": "European Union Public Licence 1.2",
+  "name": "European Union Public License 1.2",
   "family": "copyleft with compatibility appendix",
   "commercial_product_integration": "Conditional",
   "main_consideration": "Distribution/share-alike and enumerated compatible license provisions; jurisdiction/compatibility review",
