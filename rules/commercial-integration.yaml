@@ -133,6 +133,11 @@ families:
     default: block
     conditions: [analyse_base_license_plus_sale_restriction, obtain_permission_if_selling_or_monetising]
     legal_review: true
+  party_exclusion:
+    licenses: [LicenseRef-MITNC-1.0]
+    default: block
+    conditions: [check_no_excluded_party_receives_the_work, keep_exclusion_in_copies_and_derivatives, check_development_and_ai_tooling]
+    legal_review: true
   proprietary:
     licenses: [LicenseRef-Proprietary]
     default: unknown

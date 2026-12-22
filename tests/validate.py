@@ -88,7 +88,7 @@ def triggers(lic, activity):
         out.add("strong-copyleft-distribution")
     if d["family"] == "library copyleft" and activity == "distributed_binary":
         out.add("library-copyleft-distribution")
-    if lic in ("BUSL-1.1", "LicenseRef-Proprietary", "Commons-Clause"):
+    if lic in ("BUSL-1.1", "LicenseRef-Proprietary", "Commons-Clause", "LicenseRef-MITNC-1.0"):
         out.add("custom-terms")
     if d["legal_review_required"]:
         out.add("legal-review-flag")
